@@ -55,13 +55,13 @@ function IndexPage() {
               <img src={profileImg} alt="Sheryl Morgan Kausek" className="profile-pic" />
               <div className="info-wrapper">
                 <h2 className="fade-in fade-in--on-load">
-                  Senior AEM Content Author | Enterprise CMS | Technical Web Producer
+                  AEM Content Author | Enterprise CMS | Content Specialist
                 </h2>
                 <p className="fade-in fade-in--on-load" style={{ '--fade-delay': '0.15s' }}>
-                  Hi. I'm a <strong>Senior AEM Content Author</strong> with 20 years of web production experience, including more than 13 years supporting <strong>IBM</strong>'s digital ecosystem. I've created and maintained over 400 pages in Adobe Experience Manager (AEM), with additional experience in Drupal, WordPress, custom CMS platforms, and Gatsby/MDX. My front-end background in HTML, CSS, and JavaScript helps me troubleshoot issues, refine layouts, and bridge the gap between content authoring and development.
+                  Hi. I'm a web production professional with 20 years of experience building and maintaining websites. I currently work at <strong>Humana</strong> as a Configuration Professional II, supporting web content delivery using Adobe Experience Manager (AEM). Previously, I spent more than 13 years supporting <strong>IBM</strong>'s digital ecosystem.
                 </p>
                 <p className="fade-in fade-in--on-load" style={{ '--fade-delay': '0.15s' }}>
-                  I'm experienced in translating Figma designs into production-ready AEM pages using existing components and templates. I've also expanded my skills through hands-on projects with AEM Edge Delivery Services (EDS), including block-based authoring and the Universal Editor. My work emphasizes responsive QA, accessibility, and publishing workflows, and I enjoy collaborating with designers, writers, developers, and stakeholders to deliver polished, functional web experiences.
+                  My background combines content management, front-end development, and technical collaboration. I've worked extensively with enterprise CMS platforms including AEM and Drupal, as well as WordPress and Gatsby/MDX. I enjoy working with designers, writers, developers, and other teams to turn content and design requirements into polished, accessible, and responsive web experiences.
                 </p>
               </div>
             </div>
@@ -114,47 +114,6 @@ function IndexPage() {
             </div>
           </section>
 
-          <section id="featured-project">
-            <div className="header-container">
-              <h3 className="fade-in">Featured Client Work</h3>
-            </div>
-            <div className="section-container">
-              <div className="two-cols">
-                <a href="https://davidkausek.com" target="_blank" rel="noopener noreferrer">
-                  <img src={projectImg} alt="WordPress website recently launched" className="project-img fade-in" />
-                </a>
-              </div>
-              <div className="two-cols">
-                <p className="fade-in">
-                  Designed, developed, and launched a custom WordPress website for a client.
-                </p><br/>
-                <p className="fade-in">
-                  <strong>Live site:</strong> <a href="https://davidkausek.com" target="_blank" rel="noopener noreferrer">https://davidkausek.com</a>
-                </p>
-                <ul className="fade-in--stagger">
-                  <li className="fade-in" style={{ '--fade-delay': '0.1s' }}>
-                    Built a custom WordPress block theme with reusable page templates and patterns
-                  </li>
-                  <li className="fade-in">
-                    Created a consistent design system for typography, colors, and page layouts
-                  </li>
-                  <li className="fade-in">
-                    Wrote custom CSS to ensure pages display correctly across screen sizes
-                  </li>
-                  <li className="fade-in">
-                    Selected and configured plugins to support site functionality
-                  </li>
-                  <li className="fade-in">
-                    Organized site content and navigation to make information easy to find
-                  </li>
-                  <li className="fade-in">
-                    Managed the project from initial concept through launch
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </section>
-
           <section id="experience">
             <div className="section-container">
               <div className="cv-header">
@@ -163,6 +122,20 @@ function IndexPage() {
               <div>
                 <h3 className="fade-in">Professional experience</h3>
               </div>
+              <div>
+                <h5 className="fade-in">AEM Content Author (Configuration Professional II)</h5>
+                <p className="fade-in"><em>2026 – Present</em></p>
+                <p className="fade-in">
+                  <span>Humana</span>
+                </p>
+                <ul className="fade-in--stagger">
+                  <li className="fade-in">Create, update, and publish web content across Humana's digital properties using both headless and traditional AEM.</li>
+                  <li className="fade-in">Build new pages using AEM components, templates, workflows, and digital assets.</li>
+                  <li className="fade-in">Perform responsive QA and verify content accuracy.</li>
+                  <li className="fade-in">Contribute to documentation, authoring best practices, and content governance.</li>
+                </ul>
+              </div>
+
               <div>
                 <h5 className="fade-in">Web Producer / Front-End Developer (Software Engineer; Contract via Infinite Computer Solutions)</h5>
                 <p className="fade-in"><em>2023 – 2026</em></p>
@@ -255,6 +228,47 @@ function IndexPage() {
               </p>
             </div>
           </section>
+
+          <section id="featured-project">
+            <div className="header-container">
+              <h3 className="fade-in">Featured Client Work</h3>
+            </div>
+            <div className="section-container">
+              <div className="two-cols">
+                <a href="https://davidkausek.com" target="_blank" rel="noopener noreferrer">
+                  <img src={projectImg} alt="WordPress website recently launched" className="project-img fade-in" />
+                </a>
+              </div>
+              <div className="two-cols">
+                <p className="fade-in">
+                  Designed, developed, and launched a custom WordPress website for a client.
+                </p><br/>
+                <p className="fade-in">
+                  <strong>Live site:</strong> <a href="https://davidkausek.com" target="_blank" rel="noopener noreferrer">https://davidkausek.com</a>
+                </p>
+                <ul className="fade-in--stagger">
+                  <li className="fade-in" style={{ '--fade-delay': '0.1s' }}>
+                    Built a custom WordPress block theme with reusable page templates and patterns
+                  </li>
+                  <li className="fade-in">
+                    Created a consistent design system for typography, colors, and page layouts
+                  </li>
+                  <li className="fade-in">
+                    Wrote custom CSS to ensure pages display correctly across screen sizes
+                  </li>
+                  <li className="fade-in">
+                    Selected and configured plugins to support site functionality
+                  </li>
+                  <li className="fade-in">
+                    Organized site content and navigation to make information easy to find
+                  </li>
+                  <li className="fade-in">
+                    Managed the project from initial concept through launch
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </section>
         </div>
       </main>
       <SiteFooter />
@@ -265,8 +279,8 @@ function IndexPage() {
 // You'll learn about this in the next task, just copy it for now
 export const Head = () => (
   <>
-    <title>Sheryl Morgan Kausek: Senior AEM Content Author, Enterprise CMS, Technical Web Producer</title>
-    <meta name="description" content="Sheryl Morgan Kausek is a NYC-based senior AEM content author and front-end web developer who maintains enterprise and multilingual websites." />
+    <title>Sheryl Morgan Kausek: AEM Content Author, Enterprise CMS, Content Specialist</title>
+    <meta name="description" content="Sheryl Morgan Kausek is a NYC-based web production professional specializing in AEM content authoring and enterprise web content management." />
   </>
 )
 

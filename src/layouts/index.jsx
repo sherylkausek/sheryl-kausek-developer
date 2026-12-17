@@ -10,7 +10,7 @@ export default function Layout({ children, pageContext, location }) {
   const { title } = pageContext?.frontmatter || {};
 
   // 2. Set a fallback for the title specifically
-  const displayTitle = title || "Sheryl Kausek - Senior AEM Content Author, Enterprise CMS, Technical Web Producer";
+  const displayTitle = title || "Sheryl Kausek - AEM Content Author, Enterprise CMS, Content Specialist";
 
   //3. Check if homepage
   const isHomepage = location.pathname === "/";
@@ -23,7 +23,7 @@ export default function Layout({ children, pageContext, location }) {
     <>
       <Helmet>
         <title>{displayTitle}</title>
-        <meta name="description" content="Sheryl Morgan Kausek is a NYC-based senior AEM content author and front-end web developer who maintains enterprise and multilingual websites." />
+        <meta name="description" content="Sheryl Morgan Kausek is a NYC-based web production professional specializing in AEM content authoring and enterprise web content management." />
       </Helmet>
       <Header/>
       <main className='mdx-layout'>
